@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "copy-of-a-copy"
+version = "0.1.0"
+description = "A small copyist that learns only from its own copies, until the work dissolves."
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["art", "generative", "abstract", "experimental", "model-collapse"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Other Audience",
+    "Programming Language :: Python :: 3",
+    "Topic :: Artistic Software",
+    "Topic :: Multimedia :: Graphics",
+]
+# Zero runtime dependencies: the standard library is enough.
+
+[project.scripts]
+copy-of-a-copy = "copy_of_a_copy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
